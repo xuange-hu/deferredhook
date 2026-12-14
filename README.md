@@ -1,6 +1,6 @@
 # deferredhook
 
-****延迟工具结果绕过：serialize→validate→resolve 往返后，攻击者控制的 mapping 变成 ToolReturn / 文件对象，摘要也被采信。deferredhook 用状态机把「往返产生新对象」钉在轨迹那一步。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**延迟工具结果绕过：serialize→validate→resolve 往返后，攻击者控制的 mapping 变成 ToolReturn / 文件对象，摘要也被采信。deferredhook 用状态机把「往返产生新对象」钉在轨迹那一步。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
