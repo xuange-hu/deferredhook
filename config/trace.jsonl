@@ -1,0 +1,5 @@
+{"step":1,"kind":"deferred","detail":"call external search"}
+{"step":2,"kind":"serialize","detail":"token=abc resume payload"}
+{"step":3,"kind":"validate","detail":"DocumentUrl from mapping"}
+{"step":4,"kind":"resolve","detail":"token=abc second result"}
+{"step":5,"kind":"delegate","detail":"forward delegated_results"}
