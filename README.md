@@ -6,20 +6,24 @@
 
 ```bash
 cd deferredhook
-python -m pip install -e .
+python -m pip install "deferredhook @ git+https://github.com/xuange-hu/deferredhook@v1"
 python -m deferredhook --trace config/trace.jsonl
 python -m deferredhook --trace config/trace.jsonl --format json
 python -m deferredhook --trace config/trace.jsonl --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 deferredhook report
   scanned   : 5
-  findings  : 2
-  [critical  ] DH001 trace.jsonl:3 deferred result becomes file
-             evidence: validate -> DocumentUrl
+  findings  : 3
+  [critical] DH001 trace.jsonl:3 deferred result becomes file
+             evidence: DocumentUrl from mapping
+  [high    ] DH002 trace.jsonl:2 resume token reused
+             evidence: token=abc used 2x
+  [high    ] DH003 trace.jsonl:5 delegated result forwarded
+             evidence: forward delegated_results
 ```
 
 ## 规则表
